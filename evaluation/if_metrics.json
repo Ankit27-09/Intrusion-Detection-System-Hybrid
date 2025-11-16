@@ -1,0 +1,8 @@
+{
+    "model": "Isolation Forest",
+    "accuracy": 0.8484121053059331,
+    "precision": 0.5469765333218195,
+    "recall": 0.5949211045364892,
+    "f1_score": 0.5699423005544996,
+    "false_positive_rate": 0.10009372831191256
+}

@@ -1,0 +1,8 @@
+{
+    "model": "Hybrid (RF + IF)",
+    "accuracy": 0.747572218929457,
+    "precision": 0.830253502589012,
+    "recall": 0.747572218929457,
+    "f1_score": 0.7867435508940864,
+    "false_positive_rate": 0.0
+}

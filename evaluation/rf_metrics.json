@@ -1,0 +1,8 @@
+{
+    "model": "Random Forest",
+    "accuracy": 0.9984141866859079,
+    "precision": 0.9983894277474216,
+    "recall": 0.9984141866859079,
+    "f1_score": 0.9982465599312607,
+    "false_positive_rate": 0.00011327237957800941
+}
